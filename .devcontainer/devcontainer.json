@@ -1,0 +1,7 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+
+  "registry.gitlab.com/pravorskyi/devcontainer-features/codex:1": {},
+
+  "features": {}
+}
